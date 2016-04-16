@@ -9,9 +9,9 @@ O = Obsolete (Or not considered to matter)
 |Check| ISSUES       	 				     
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
    X   Knife salvage needs to yield 1 ingot
-   -   More deadly dragons, less deadly minotaurs
-   -   Localise research book tooltip text
-   -   Change tooltip on craft metre so servers don't need names
+   X   More deadly dragons, less deadly minotaurs
+   X   Localise research book tooltip text
+   X   Change tooltip on craft metre so servers don't need names
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 |Check| CONTENT		 				     
